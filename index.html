@@ -491,7 +491,7 @@
 
     <!-- FORMULAIRE N°1 : COMMANDE NORMALE -->
     <section id="commande-normale" class="info-section reveal">
-        <h2>Passer une commande (Paiement à la récupération)</h2>
+        <h2>Passer une commande</h2>
         <p style="margin-bottom: 20px; color: #555;">Cochez vos articles et choisissez vos quantités. Vous payerez directement sur place lors de la prise de votre commande.</p>
         
         <!-- REMPLACEZ L'URL PAR VOTRE CODE FORMSPREE N°1 -->
@@ -629,12 +629,8 @@
                     <input type="email" id="email-cmd" name="_replyto" required placeholder="votre@email.com">
                 </div>
                 <div class="form-group">
-                    <label for="lieu-retrait">Point de retrait souhaité *</label>
-                    <select id="lieu-retrait" name="Lieu_Retrait" required>
-                        <option value="">-- Sélectionnez un point de collecte --</option>
-                        <option value="École Massey-Vanier (2e et 4e Samedi du mois)">180 Rue Adélard - Godbout, Cowansville, QC J2K 3R9 (2e et 4e Samedi du mois)</option>
-                        <option value="Marché de Sutton">Marché de Sutton (Selon les dates affichées)</option>
-                    </select>
+                    <label for="adresse-cmd">Adresse *</label>
+                    <input type="text" id="adresse-cmd" name="Adresse" required placeholder="Numéro et nom de rue, ville, code postal">
                 </div>
             </div>
 
